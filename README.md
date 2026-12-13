@@ -7,7 +7,17 @@
 
 
 ---
+## ⚡ Contributions
+<img alt="snake eating my contributions" src="https://raw.githubusercontent.com/CryAndRRich/CryAndRRich/output/github-contribution-grid-snake.svg" />
 
+<table cellpadding="0" align="center">
+  <tr style="padding: 0">
+    <!-- GitHub Stats Card -->  
+    <td valign="top"><img height="165" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CryAndRRich&theme=vision_friendly_dark"/></td>
+    <!-- GitHub Top Language Card -->
+    <td valign="top"><img height="200" src="https://github-readme-stats-git-master-simplysabir.vercel.app/api/top-langs/?username=CryAndRRich&langs_count=6&layout=compact&theme=vision-friendly-dark"/></td>
+  </tr>
+</table>
 
 ### 🛠️ Technologies & Tools
 
